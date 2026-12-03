@@ -8,8 +8,8 @@
     "western"
   ],
   "startDate": "2023-01-01",
-  "endDate": "2026-12-01",
-  "generatedAt": "2026-12-01T23:18:41Z",
+  "endDate": "2026-12-03",
+  "generatedAt": "2026-12-03T04:27:09Z",
   "rows": [
     {
       "date": "2023-01-03",
@@ -5998,6 +5998,12 @@
       "national": 33.4,
       "iowaMn": 33.77,
       "western": 33.46
+    },
+    {
+      "date": "2026-12-02",
+      "national": 32.22,
+      "iowaMn": 33.28,
+      "western": 30.62
     }
   ]
 }
