@@ -3,7 +3,7 @@
   "report": "AMS_2868",
   "description": "National avg retail feature price ($/lb) for key pork cuts",
   "priceUnit": "$/lb",
-  "generatedAt": "2026-12-04",
+  "generatedAt": "2026-12-05",
   "rows": [
     {
       "week_start": "2023-01-07",
@@ -17196,6 +17196,126 @@
       "type": "St. Louis Spareribs",
       "condition": "Frozen",
       "price_avg": 4.49
+    },
+    {
+      "week_start": "2026-11-28",
+      "week_end": "2026-12-04",
+      "section": "Loin",
+      "type": "Backribs",
+      "condition": "Fresh",
+      "price_avg": 3.9336
+    },
+    {
+      "week_start": "2026-11-28",
+      "week_end": "2026-12-04",
+      "section": "Loin",
+      "type": "Backribs",
+      "condition": "Frozen",
+      "price_avg": 4.57
+    },
+    {
+      "week_start": "2026-11-28",
+      "week_end": "2026-12-04",
+      "section": "Processed",
+      "type": "Breakfast Sausage",
+      "condition": "Fresh",
+      "price_avg": 5.1335
+    },
+    {
+      "week_start": "2026-11-28",
+      "week_end": "2026-12-04",
+      "section": "Processed",
+      "type": "Breakfast Sausage",
+      "condition": "Frozen",
+      "price_avg": 3.67
+    },
+    {
+      "week_start": "2026-11-28",
+      "week_end": "2026-12-04",
+      "section": "Processed",
+      "type": "Breakfast Sausage",
+      "condition": "Prepared",
+      "price_avg": 6.65
+    },
+    {
+      "week_start": "2026-11-28",
+      "week_end": "2026-12-04",
+      "section": "Shoulder",
+      "type": "Butt Roast",
+      "condition": "Fresh",
+      "price_avg": 2.0886
+    },
+    {
+      "week_start": "2026-11-28",
+      "week_end": "2026-12-04",
+      "section": "Ground",
+      "type": "Ground Pork",
+      "condition": "Fresh",
+      "price_avg": 4.3886
+    },
+    {
+      "week_start": "2026-11-28",
+      "week_end": "2026-12-04",
+      "section": "Loin",
+      "type": "Loin Chops (Bone-In)",
+      "condition": "Fresh",
+      "price_avg": 3.1887
+    },
+    {
+      "week_start": "2026-11-28",
+      "week_end": "2026-12-04",
+      "section": "Loin",
+      "type": "Loin Chops (Boneless)",
+      "condition": "Fresh",
+      "price_avg": 3.6714
+    },
+    {
+      "week_start": "2026-11-28",
+      "week_end": "2026-12-04",
+      "section": "Belly",
+      "type": "Pork Belly",
+      "condition": "Fresh",
+      "price_avg": 4.23
+    },
+    {
+      "week_start": "2026-11-28",
+      "week_end": "2026-12-04",
+      "section": "Processed",
+      "type": "Sliced Bacon",
+      "condition": "Fresh",
+      "price_avg": 5.6014
+    },
+    {
+      "week_start": "2026-11-28",
+      "week_end": "2026-12-04",
+      "section": "Rib",
+      "type": "Spareribs",
+      "condition": "Fresh",
+      "price_avg": 3.0249
+    },
+    {
+      "week_start": "2026-11-28",
+      "week_end": "2026-12-04",
+      "section": "Rib",
+      "type": "Spareribs",
+      "condition": "Frozen",
+      "price_avg": 2.16
+    },
+    {
+      "week_start": "2026-11-28",
+      "week_end": "2026-12-04",
+      "section": "Rib",
+      "type": "St. Louis Spareribs",
+      "condition": "Fresh",
+      "price_avg": 3.2273
+    },
+    {
+      "week_start": "2026-11-28",
+      "week_end": "2026-12-04",
+      "section": "Rib",
+      "type": "St. Louis Spareribs",
+      "condition": "Frozen",
+      "price_avg": 3.46
     }
   ]
 }
